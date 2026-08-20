@@ -1,0 +1,10 @@
+{
+  "name": "e-SAKIP Puskesmas",
+  "description": "Aplikasi pelaporan e-SAKIP Puskesmas untuk Penanggung Jawab (PJ) program mengunggah bukti dukung indikator target kinerja serta pemantauan progres real-time oleh Kepala Puskesmas.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

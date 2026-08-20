@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F9FBF7;
+    color: #3D4439;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
